@@ -23,7 +23,7 @@ export default function AchievementsPage() {
     if (saved) {
       setIsDark(saved === "dark");
     } else {
-      setIsDark(prefersDark);
+      setIsDark(true);
     }
   }, []);
 
