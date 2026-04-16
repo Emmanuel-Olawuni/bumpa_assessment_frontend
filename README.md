@@ -6,13 +6,19 @@ Customer-facing dashboard that displays achievement progress, badge tiers, and r
 
 ## Setup
 
+
 ```bash
+
+
+# Clone the repository
+git clone https://github.com/Emmanuel-Olawuni/bumpa_assessment_frontend.git
+cd bumpa_assessment_frontend
+
 # Install dependencies
 npm install
 
 # Create environment file
-echo 'NEXT_PUBLIC_API_URL=http://localhost:8000/api
-NEXT_PUBLIC_USER_ID=1' > .env.local
+echo 'NEXT_PUBLIC_API_URL=http://localhost:8000/api' > .env.local
 
 # Start dev server
 npm run dev
